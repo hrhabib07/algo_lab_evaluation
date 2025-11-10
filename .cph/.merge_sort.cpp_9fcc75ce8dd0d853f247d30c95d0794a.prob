@@ -1,0 +1,1 @@
+{"name":"Local: merge_sort","url":"d:\\academic\\2-2\\algo\\merge_sort.cpp","tests":[{"id":1762492458254,"input":"7\n1 2 3 9 5 6 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\academic\\2-2\\algo\\merge_sort.cpp","group":"local","local":true}

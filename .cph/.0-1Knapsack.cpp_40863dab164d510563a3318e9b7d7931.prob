@@ -1,0 +1,1 @@
+{"name":"Local: 0-1Knapsack","url":"d:\\academic\\2-2\\algo\\0-1Knapsack.cpp","tests":[{"id":1762591566684,"input":"4\n7\n10 20 30 40\n1 3 4 5","output":"70"},{"id":1762591607581,"input":"5 10\n10 40 30 50 35\n1 3 4 6 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\academic\\2-2\\algo\\0-1Knapsack.cpp","group":"local","local":true}

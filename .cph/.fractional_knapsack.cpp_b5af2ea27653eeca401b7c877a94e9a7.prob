@@ -1,0 +1,1 @@
+{"name":"Local: fractional_knapsack","url":"d:\\academic\\2-2\\algo\\fractional_knapsack.cpp","tests":[{"id":1762582365276,"input":"3 50\n60 10\n100 20\n120 30\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\academic\\2-2\\algo\\fractional_knapsack.cpp","group":"local","local":true}
