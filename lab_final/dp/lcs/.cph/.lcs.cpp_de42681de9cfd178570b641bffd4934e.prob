@@ -1,0 +1,1 @@
+{"name":"Local: lcs","url":"d:\\academic\\2-2\\algo\\lab_final\\dp\\lcs\\lcs.cpp","tests":[{"id":1764654816286,"input":"ABCDE\nAKBCE","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\academic\\2-2\\algo\\lab_final\\dp\\lcs\\lcs.cpp","group":"local","local":true}
